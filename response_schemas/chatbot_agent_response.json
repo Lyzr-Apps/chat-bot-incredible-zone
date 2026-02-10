@@ -1,0 +1,43 @@
+{
+  "agent_name": "Chatbot Agent",
+  "agent_id": "698bbcec036b365400497da7",
+  "agent_purpose": "conversational_assistant",
+  "description": "Conversational chatbot agent that returns plain text responses. Response structure: { raw_text: string }. The agent provides helpful, friendly, and detailed natural language answers to user queries.",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Chatbot Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "is_actual_tested": false,
+  "test_timestamp": null,
+  "test_message_used": "Hello, provide a sample response",
+  "raw_test_response": "Hello there! I'd be happy to help you with anything you need. Is there a specific topic or question you'd like to discuss? I'm knowledgeable about a wide range of subjects and can provide information, answer questions, offer suggestions, or engage in friendly conversation. Feel free to ask me anything!",
+  "test_error": "Response not valid JSON: Expecting value: line 1 column 1 (char 0)"
+}
